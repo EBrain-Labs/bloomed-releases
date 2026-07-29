@@ -1,0 +1,5 @@
+47bd81ae7bee3ca6de348158edacf630c469a46b88b267d70dd3c40e4d4a51ea  ./blmd_v0.1.2_darwin_amd64.tar.gz
+30cd5e4a478c55b6b5c1b2170b227e73f0c326f5beb795ce7fa4e309ca51da35  ./blmd_v0.1.2_darwin_arm64.tar.gz
+dc193faefa71016f3d50493e4ff4b2f5eab8adf0a2e82d55e79e7d72c2415bac  ./blmd_v0.1.2_linux_amd64.tar.gz
+d2f53db6934223a50560bd33f62fdc472f53719a1fc8e88da4f22388d97fc31d  ./blmd_v0.1.2_linux_arm64.tar.gz
+00274ace6086fbb25f0a6b95b4ac07cf7f198976f9874867990fc3033467d45c  ./blmd_v0.1.2_windows_amd64.zip
